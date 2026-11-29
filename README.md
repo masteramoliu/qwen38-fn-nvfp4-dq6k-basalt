@@ -32,6 +32,37 @@
 - 还原后整体 SHA256：
   `177f9b70c63ecd7efd17fc705ad85a8c8253d59e4f04dd10a001b556d15fad33`
 
+## 下载方式（权重本体在魔搭，GitHub 不存放）
+
+模型仓库页：<https://www.modelscope.cn/models/masteramo/qwen38-fn-nvfp4-dq6k-basalt>
+
+### ModelScope SDK
+
+```bash
+pip install modelscope
+```
+
+```python
+from modelscope import snapshot_download
+model_dir = snapshot_download('masteramo/qwen38-fn-nvfp4-dq6k-basalt')
+```
+
+### Git 克隆
+
+```bash
+git clone https://www.modelscope.cn/masteramo/qwen38-fn-nvfp4-dq6k-basalt.git
+```
+
+### 分片直链（5 片全部下载齐全）
+
+```
+https://www.modelscope.cn/models/masteramo/qwen38-fn-nvfp4-dq6k-basalt/resolve/master/Qwen3.8-FN-NVFP4-DQ6_K.basalt-00001-of-00005
+https://www.modelscope.cn/models/masteramo/qwen38-fn-nvfp4-dq6k-basalt/resolve/master/Qwen3.8-FN-NVFP4-DQ6_K.basalt-00002-of-00005
+https://www.modelscope.cn/models/masteramo/qwen38-fn-nvfp4-dq6k-basalt/resolve/master/Qwen3.8-FN-NVFP4-DQ6_K.basalt-00003-of-00005
+https://www.modelscope.cn/models/masteramo/qwen38-fn-nvfp4-dq6k-basalt/resolve/master/Qwen3.8-FN-NVFP4-DQ6_K.basalt-00004-of-00005
+https://www.modelscope.cn/models/masteramo/qwen38-fn-nvfp4-dq6k-basalt/resolve/master/Qwen3.8-FN-NVFP4-DQ6_K.basalt-00005-of-00005
+```
+
 ## 一、用脚本合并（推荐，自动校验大小与整体哈希）
 
 把 5 个分片、`manifest.json`、`merge_basalt.py` 放在同一目录，然后在该目录执行：
