@@ -1,0 +1,43 @@
+{
+  "original_file": "Qwen3.8-FN-NVFP4-DQ6_K.basalt",
+  "total_size": 131681979197,
+  "shard_count": 5,
+  "shard_bytes": 32212254720,
+  "shards": [
+    {
+      "index": 1,
+      "name": "Qwen3.8-FN-NVFP4-DQ6_K.basalt-00001-of-00005",
+      "offset": 0,
+      "size": 32212254720,
+      "sha256": "43687fb1aea26dbbf1333ff7a5bfdda16d9ef5a4d4d617545c022affbf00561d"
+    },
+    {
+      "index": 2,
+      "name": "Qwen3.8-FN-NVFP4-DQ6_K.basalt-00002-of-00005",
+      "offset": 32212254720,
+      "size": 32212254720,
+      "sha256": "a0b52c69bff365b526629dcb8f5bed1872837608cd3e3fc9eb318a7bcded00d8"
+    },
+    {
+      "index": 3,
+      "name": "Qwen3.8-FN-NVFP4-DQ6_K.basalt-00003-of-00005",
+      "offset": 64424509440,
+      "size": 32212254720,
+      "sha256": "1e5d6929e80aa4ea948c869ff07e9acdcec8d5af69a316ff0edc6623f7e2ec07"
+    },
+    {
+      "index": 4,
+      "name": "Qwen3.8-FN-NVFP4-DQ6_K.basalt-00004-of-00005",
+      "offset": 96636764160,
+      "size": 32212254720,
+      "sha256": "426f533d4f02f0c70d88dacd2bf5cd3a19cee07a46347d2ff422edc7cc8d83c0"
+    },
+    {
+      "index": 5,
+      "name": "Qwen3.8-FN-NVFP4-DQ6_K.basalt-00005-of-00005",
+      "offset": 128849018880,
+      "size": 2832960317,
+      "sha256": "332c120906d537f1c3016470305a6c82fd13f8188f97c2205c9a9103ef33ee79"
+    }
+  ]
+}
